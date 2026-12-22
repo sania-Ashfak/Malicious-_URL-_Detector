@@ -1,0 +1,2 @@
+model,cv_f1,best_params,n_candidates,total_fits,fit_seconds
+logreg,0.9949874654616261,{'clf__C': 30},4,12,66.9
